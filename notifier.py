@@ -5,15 +5,15 @@ from twilio.rest import Client
 import time
 
 # =============== CONFIG ===============
-EMAIL = "varshithareddym26@gmail.com"
-APP_PASSWORD = "qeubmsmzbirsmsli"
+EMAIL = "xxxxxxxxxxxxxx@gmail.com"
+APP_PASSWORD = "xxxxxxxxxxxxxxxx"
 IMAP_SERVER = "imap.gmail.com"
 IMAP_PORT = 993
 
-TWILIO_SID = "AC94a9fbae4dc1dfe2951b2989ca719753"
-TWILIO_AUTH_TOKEN = "a00f62ff5c2e1fe2a4ea5f27de4c4428"
+TWILIO_SID = "xxxxxxxxxxxxxxxxxxxxxxxxxx"
+TWILIO_AUTH_TOKEN = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 FROM_WHATSAPP = "whatsapp:+14155238886"       # Twilio sandbox number
-TO_WHATSAPP = "whatsapp:+917569581081"        # Your WhatsApp number
+TO_WHATSAPP = "whatsapp:+91xxxxxxxxxx"        # Your WhatsApp number
 
 KEYWORDS = ["urgent", "interview", "offer","important", "recruiter", "job", "application", "resume", "hiring", "vacancy", "position", "opportunity", "candidate", "selection", "shortlist", "interview schedule", "job alert", "job notification",]
 IMPORTANT_SENDERS = ["recruiter@example.com"]
@@ -69,13 +69,13 @@ from email.header import decode_header
 from twilio.rest import Client
 
 # === CONFIG ===
-TWILIO_SID = 'AC94a9fbae4dc1dfe2951b2989ca719753'           # Replace with your Twilio SID
-TWILIO_AUTH_TOKEN = 'a00f62ff5c2e1fe2a4ea5f27de4c4428'     # Replace with your Twilio Auth Token
+TWILIO_SID = 'xxxxxxxxxxxxxxxxxxxxxxxxxxx'           # Replace with your Twilio SID
+TWILIO_AUTH_TOKEN = 'xxxxxxxxxxxxxxxxx'     # Replace with your Twilio Auth Token
 FROM_WA = 'whatsapp:+14155238886'         # Twilio sandbox WhatsApp number
-TO_WA = 'whatsapp:+917569581081'          # Your verified WhatsApp number
+TO_WA = 'whatsapp:+91xxxxxxxxx'          # Your verified WhatsApp number
 
-EMAIL_USER = 'varshithareddym26@gmail.com'       # Your Gmail
-EMAIL_PASS = 'qeubmsmzbirsmsli'          # App password (not your Gmail password)
+EMAIL_USER = 'xxxxxxxxxxxxxxxxxx@gmail.com'       # Your Gmail
+EMAIL_PASS = 'xxxxxxxxxxxxx'          # App password (not your Gmail password)
 
 client = Client(TWILIO_SID, TWILIO_AUTH_TOKEN)
 mail = None
